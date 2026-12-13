@@ -1,0 +1,9 @@
+__pycache__/
+*.py[cod]
+.venv/
+.reference/
+*.pt
+*.pth
+*.safetensors
+results/nlp/smoke*/
+hw3_nlp_solution_*.zip
